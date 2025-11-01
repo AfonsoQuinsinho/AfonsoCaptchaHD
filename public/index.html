@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Captcha Resolver Afonso</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Formulário com reCAPTCHA</h2>
+    <p>Este formulário mostra o reCAPTCHA do Google (v2). Preencha e clique em "Enviar".</p>
+    <form id="captcha-form">
+      <label>Nome:</label>
+      <input type="text" id="nome" required>
+      <div class="g-recaptcha" data-sitekey="6LcV3P0rAAAAAOpMWNtjIex0BBIiRRTstBsoYNiK"></div>
+      <button type="submit">Enviar</button>
+    </form>
+    <div id="resultado"></div>
+    <div class="sonic-run">
+      <img src="https://media.tenor.com/9G0YSlT0VbAAAAAC/sonic-run.gif" alt="Sonic correndo">
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
